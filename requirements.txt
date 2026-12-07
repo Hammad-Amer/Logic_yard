@@ -1,0 +1,8 @@
+jupyter
+ipykernel
+python-dotenv
+google-genai
+groq
+openai
+anthropic
+tiktoken

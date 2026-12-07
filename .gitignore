@@ -1,0 +1,9 @@
+# secrets
+.env
+# python / jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# daily task briefs
+TASK.txt
+task.txt

@@ -1,0 +1,2 @@
+- [ ] prepare RAG demo
+- [ ] read Anthropic's agents article
